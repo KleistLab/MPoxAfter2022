@@ -342,6 +342,8 @@ parameter_sets = {
 	"model_2nddiag": model1_parameters,
 	"model_base": model1_parameters,
 	"model2022": model2022_parameters,
+	"model2022has": model2022_parameters,
+	#"model2022has": model1_parameters,
 	"model22alt": model2022_parameters,
 	'fitting': model1_parameters,
 	'demo': model1_parameters
